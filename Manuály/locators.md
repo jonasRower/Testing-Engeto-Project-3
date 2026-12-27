@@ -76,5 +76,34 @@ Cmd vrátí:
   1 passed (4.9s)
 ```
 
+### Další způsoby zadání lokátoru
+
+Pokud zadáváme lokátor pomocí xPath, pak můžeme zpřehlednit kód, pomocí:
+```javascript
+    const xpath = 'xpath=//' + path;
+```
+
+Celý test tedy bude vypadat následovně:
+```javascript
+import { test, expect } from '@playwright/test';
+
+test('testuj nadpis', async ({ page }) => {
+
+    // prihlasi se na stranku
+    await page.goto('https://www.saucedemo.com/');
+
+    path uložíme jako proměnnou:
+    const path = 'html/body/div/div/div[1]'
+    const xpath = 'xpath=//' + path;
+
+    // lokátor definovaný s xpath
+    const locatorSwagLabs = page.locator(xpath);
+
+    // pokud je lokátor správně, pak by test měl proběhnout
+    await expect(locatorSwagLabs).toHaveText('Swag Labs');
+    
+});
+```
+
 
 
