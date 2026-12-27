@@ -39,6 +39,14 @@ Running 2 tests using 1 worker
   2 passed (6.2s)
 ```
 
+<details>
+
+<summary>DELETE</summary>
+
+
+
+</details>
+
 ```cmd
 ├───node_modules
 │   ├───.bin
