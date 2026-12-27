@@ -143,4 +143,10 @@ test('testuj nadpis', async ({ page }) => {
 });
 ```
 
+Nebo lokátor můžeme definovat takto:
+```javascript
+    const locatorSwagLabs = page.locator('html > body > div > div > div:nth-child(1)');
+```
+
+
 
