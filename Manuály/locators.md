@@ -92,7 +92,7 @@ test('testuj nadpis', async ({ page }) => {
     // prihlasi se na stranku
     await page.goto('https://www.saucedemo.com/');
 
-    path uložíme jako proměnnou:
+    //path uložíme jako proměnnou:
     const path = 'html/body/div/div/div[1]'
     const xpath = 'xpath=//' + path;
 
