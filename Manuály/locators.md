@@ -114,5 +114,10 @@ test('testuj nadpis', async ({ page }) => {
 });
 ```
 
+Můžeme též přepsat xpath ve formátu:
+```javascript
+    const path = 'html/body/div[contains(@id, "root")]/div[contains(@class, "login_container")]/div[contains(@class, "login_logo")]'
+    const xpath = 'xpath=//' + path;
+```
 
 
