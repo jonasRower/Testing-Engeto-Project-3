@@ -17,7 +17,7 @@ https://www.saucedemo.com/
     <div id="root">
       <div class="login_container">
         <div class="login_logo">Swag Labs</div>
-        <!-- Pro testování textu 'Swag Labs' nás zajímají poze řádky výše. -->
+        <!-- Pro testování textu 'Swag Labs' nás zajímají pouze řádky výše. -->
 
         
         
