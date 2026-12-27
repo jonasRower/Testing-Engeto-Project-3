@@ -6,7 +6,8 @@ Vygenerujeme a spustíme první test.<br>
 Zapisujeme příkazy do cmd:<br>
 
 Je potřeba mít nainstalované prostředí nodeJs, můžeme postupovat dle stránek níže: <br>
-https://nodejs.org/en/download
+https://nodejs.org/en/download 
+<br>
 
 Po instalaci ověříme verzi nodeJs: <br>
 ```cmd
