@@ -43,3 +43,20 @@ https://www.saucedemo.com/
 
 ### Funkční test v Playwrightu
 
+```javascript
+import { test, expect } from '@playwright/test';
+
+test('testuj nadpis', async ({ page }) => {
+
+    // prihlasi se na stranku
+    await page.goto('https://www.saucedemo.com/');
+
+    // lokátor definovaný s xpath
+    const locatorSwagLabs = page.locator('xpath=//html/body/div/div/div[1]');
+
+    // pokud je lokátor správně, pak by test měl proběhnout
+    await expect(locatorSwagLabs).toHaveText('Swag Labs');
+    
+});
+```
+
