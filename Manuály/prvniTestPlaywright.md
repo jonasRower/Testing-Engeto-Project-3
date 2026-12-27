@@ -109,6 +109,7 @@ C:
 ```
 
 </details>
+<br>
 
 první test spustíme: <br>
 ```cmd
