@@ -114,7 +114,7 @@ C:
 
 Vstoupíme do generované složky tests
 ```cmd
-cd sauceDemo
+cd tests
 ```
 
 Kde nalezneme generovaný test, který následně spustíme: <br>
