@@ -120,4 +120,27 @@ Můžeme též přepsat xpath ve formátu:
     const xpath = 'xpath=//' + path;
 ```
 
+Případně můžeme Lokátor definovat bez xpath:
+```javascript
+    const locatorSwagLabs = page.locator('#root > div > div:nth-child(1)');
+```
+
+V tomto případě, bude kód vypadat následovně:
+```javascript
+import { test, expect } from '@playwright/test';
+
+test('testuj nadpis', async ({ page }) => {
+
+    // prihlasi se na stranku
+    await page.goto('https://www.saucedemo.com/');
+
+    // lokátor definovaný s xpath
+    const locatorSwagLabs = page.locator('#root > div > div:nth-child(1)');
+
+    // pokud je lokátor správně, pak by test měl proběhnout
+    await expect(locatorSwagLabs).toHaveText('Swag Labs');
+    
+});
+```
+
 
