@@ -148,5 +148,22 @@ Nebo lokátor můžeme definovat takto:
     const locatorSwagLabs = page.locator('html > body > div > div > div:nth-child(1)');
 ```
 
+Kód bude následovný:
+```javascript
+import { test, expect } from '@playwright/test';
+
+test('testuj nadpis', async ({ page }) => {
+
+    // prihlasi se na stranku
+    await page.goto('https://www.saucedemo.com/');
+
+    // lokátor definovaný s xpath
+    const locatorSwagLabs = page.locator('html > body > div > div > div:nth-child(1)');
+
+    // pokud je lokátor správně, pak by test měl proběhnout
+    await expect(locatorSwagLabs).toHaveText('Swag Labs');
+    
+});
+```
 
 
