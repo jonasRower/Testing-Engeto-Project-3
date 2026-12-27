@@ -2,6 +2,8 @@
 
 ## Lokátory
 
+### Testovací stránka
+
 Lokátory si ukážeme na html stránce, níže: <br>
 Stránku jsme zjednodušili, její originál je zde: <br>
 https://www.saucedemo.com/
@@ -38,4 +40,6 @@ https://www.saucedemo.com/
   </body>
 </html>
 ```
+
+### Funkční test v Playwrightu
 
