@@ -24,3 +24,13 @@ první test spustíme: <br>
 ```cmd
 npx playwright test example.spec.js
 ```
+
+Cmd vrací:
+```cmd
+Running 2 tests using 1 worker
+
+  ok 1 example.spec.js:4:1 › has title (3.6s)
+  ok 2 example.spec.js:11:1 › get started link (601ms)
+
+  2 passed (6.2s)
+```
