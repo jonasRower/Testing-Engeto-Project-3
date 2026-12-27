@@ -24,13 +24,13 @@ Instalujeme framework v dané složce: <br>
 npm init playwright@latest
 ```
 
-
+nodeJs vygeneroval projekt: <br>
 
 <details>
 
 <summary>Generovaný projekt</summary>
 
-Strukturu můžeme ověřit příkazem v cmd: 
+Strukturu můžeme ověřit příkazem v cmd:  <br>
 ```cmd
   tree
 ```
