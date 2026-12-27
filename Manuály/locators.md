@@ -3,6 +3,9 @@
 ## Lokátory
 
 Lokátory si ukážeme na html stránce, níže: <br>
+Stránku jsme zjednodušili, její originál je zde: <br>
+https://www.saucedemo.com/
+<br>
 
 ```html
 <html lang="en"><head>
