@@ -3,11 +3,12 @@
 ## Spuštění prvního testu
 
 Vygenerujeme a spustíme první test.<br>
-Zapisujeme příkazy do cmd:<br>
+
 
 Je potřeba mít nainstalované prostředí nodeJs, můžeme postupovat dle stránek níže: <br>
 https://nodejs.org/en/download 
 <br><br>
+Níže zapisujeme příkazy do cmd:<br><br>
 
 Po instalaci ověříme verzi nodeJs: <br>
 ```cmd
