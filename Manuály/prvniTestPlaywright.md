@@ -6,7 +6,9 @@ Vygenerujeme a spustíme první test.<br>
 Do cmd zapíšeme:<br>
 
 Ověříme verzi nodeJs: <br>
+```cmd
 node --version
+```
 
 Vstoupíme do složky, kde je projekt: <br>
 cd sauceDemo
