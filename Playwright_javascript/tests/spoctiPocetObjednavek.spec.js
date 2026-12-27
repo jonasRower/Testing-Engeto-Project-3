@@ -16,6 +16,7 @@ test('spocti pocet objednavek', async ({ page }) => {
     await loginbutton.click();
 
 
+    
     // vrati lokatory vsech tlacitek (uvnitr funkce se vypisuje xpath do konzole)
     const lokatorTlac1 = vratLokatorTlacitka(1, page);
     const lokatorTlac2 = vratLokatorTlacitka(2, page);
@@ -24,6 +25,7 @@ test('spocti pocet objednavek', async ({ page }) => {
     const lokatorTlac5 = vratLokatorTlacitka(5, page);
     const lokatorTlac6 = vratLokatorTlacitka(6, page);
 
+    
     //klikne na jednotliva tlacitka
     await lokatorTlac1.click();
     await lokatorTlac2.click();
@@ -31,7 +33,7 @@ test('spocti pocet objednavek', async ({ page }) => {
     await lokatorTlac4.click();
     await lokatorTlac5.click();
     await lokatorTlac6.click();
-
+    
 
 
     const pathKosik = 'html/body/div/div/div/header/div[1]/div[3]/a/span'
@@ -79,3 +81,6 @@ test('spocti pocet objednavek', async ({ page }) => {
     }
 
 });
+
+
+//await expect(page.locator('#neexistujici-prvek')).toHaveCount(0);
