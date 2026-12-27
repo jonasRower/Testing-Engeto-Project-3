@@ -43,6 +43,8 @@ https://www.saucedemo.com/
 
 ### Funkční test v Playwrightu
 
+Ve složce tests vytvoříme soubor testujNadpis.spec.js, do kterého vložíme kód: <br>
+
 ```javascript
 import { test, expect } from '@playwright/test';
 
@@ -59,4 +61,6 @@ test('testuj nadpis', async ({ page }) => {
     
 });
 ```
+
+
 
