@@ -41,13 +41,17 @@ Running 2 tests using 1 worker
 
 <details>
 
-<summary>DELETE</summary>
+<summary>Generovaný projekt</summary>
 
+Strukturu můžeme ověřit příkazem v cmd: 
+```cmd
+  tree
+```
 
-
-</details>
+Cmd vrací:
 
 ```cmd
+C:
 ├───node_modules
 │   ├───.bin
 │   ├───@playwright
@@ -116,3 +120,5 @@ Running 2 tests using 1 worker
 ├───test-results
 └───tests
 ```
+
+</details>
