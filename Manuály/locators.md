@@ -85,6 +85,7 @@ Cmd vrátí:
 ```
 
 ### Další způsoby zadání lokátoru
+### 1)
 
 Pokud zadáváme lokátor pomocí xPath, pak můžeme zpřehlednit kód, pomocí:
 ```javascript
@@ -114,12 +115,14 @@ test('testuj nadpis', async ({ page }) => {
 });
 ```
 
+### 2)
 Můžeme též přepsat xpath ve formátu:
 ```javascript
     const path = 'html/body/div[contains(@id, "root")]/div[contains(@class, "login_container")]/div[contains(@class, "login_logo")]'
     const xpath = 'xpath=//' + path;
 ```
 
+### 3)
 Případně můžeme Lokátor definovat bez xpath:
 ```javascript
     const locatorSwagLabs = page.locator('#root > div > div:nth-child(1)');
@@ -143,6 +146,7 @@ test('testuj nadpis', async ({ page }) => {
 });
 ```
 
+### 4)
 Nebo lokátor můžeme definovat takto:
 ```javascript
     const locatorSwagLabs = page.locator('html > body > div > div > div:nth-child(1)');
