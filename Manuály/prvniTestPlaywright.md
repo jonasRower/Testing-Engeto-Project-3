@@ -38,3 +38,72 @@ Running 2 tests using 1 worker
 
   2 passed (6.2s)
 ```
+
+
+├───node_modules
+│   ├───.bin
+│   ├───@playwright
+│   │   └───test
+│   ├───@types
+│   │   └───node
+│   │       ├───assert
+│   │       ├───dns
+│   │       ├───fs
+│   │       ├───inspector
+│   │       ├───path
+│   │       ├───readline
+│   │       ├───stream
+│   │       ├───test
+│   │       ├───timers
+│   │       ├───ts5.6
+│   │       │   └───compatibility
+│   │       ├───ts5.7
+│   │       │   └───compatibility
+│   │       ├───util
+│   │       ├───web-globals
+│   │       └───zlib
+│   ├───playwright
+│   │   ├───lib
+│   │   │   ├───agents
+│   │   │   ├───cli
+│   │   │   ├───common
+│   │   │   ├───loader
+│   │   │   ├───matchers
+│   │   │   ├───mcp
+│   │   │   │   └───test
+│   │   │   ├───runner
+│   │   │   ├───transform
+│   │   │   └───worker
+│   │   └───types
+│   ├───playwright-core
+│   │   ├───bin
+│   │   ├───lib
+│   │   │   ├───entry
+│   │   │   ├───server
+│   │   │   │   ├───chromium
+│   │   │   │   └───electron
+│   │   │   ├───tools
+│   │   │   │   ├───cli-client
+│   │   │   │   ├───dashboard
+│   │   │   │   ├───skills
+│   │   │   │   │   ├───playwright-cli
+│   │   │   │   │   │   └───references
+│   │   │   │   │   ├───playwright-component-testing
+│   │   │   │   │   │   ├───references
+│   │   │   │   │   │   └───templates
+│   │   │   │   │   │       ├───react
+│   │   │   │   │   │       └───vue
+│   │   │   │   │   └───playwright-trace
+│   │   │   │   └───utils
+│   │   │   └───vite
+│   │   │       ├───dashboard
+│   │   │       │   └───assets
+│   │   │       ├───htmlReport
+│   │   │       ├───recorder
+│   │   │       │   └───assets
+│   │   │       └───traceViewer
+│   │   │           └───assets
+│   │   └───types
+│   └───undici-types
+├───test-results
+└───tests
