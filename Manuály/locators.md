@@ -80,6 +80,7 @@ Cmd vrátí:
 
 Pokud zadáváme lokátor pomocí xPath, pak můžeme zpřehlednit kód, pomocí:
 ```javascript
+    const path = 'html/body/div/div/div[1]'
     const xpath = 'xpath=//' + path;
 ```
 
