@@ -106,12 +106,18 @@ C:
 │   └───undici-types
 ├───test-results
 └───tests
+    └───example.spec.js
 ```
 
 </details>
 <br>
 
-první test spustíme: <br>
+Vstoupíme do generované složky tests
+```cmd
+cd sauceDemo
+```
+
+Kde nalezneme generovaný test, který následně spustíme: <br>
 ```cmd
 npx playwright test example.spec.js
 ```
