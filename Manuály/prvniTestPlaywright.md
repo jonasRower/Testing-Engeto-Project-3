@@ -39,7 +39,7 @@ Running 2 tests using 1 worker
   2 passed (6.2s)
 ```
 
-
+```cmd
 ├───node_modules
 │   ├───.bin
 │   ├───@playwright
@@ -107,3 +107,4 @@ Running 2 tests using 1 worker
 │   └───undici-types
 ├───test-results
 └───tests
+```
