@@ -43,6 +43,8 @@ https://www.saucedemo.com/
 </html>
 ```
 
+Vzhledem k tomu, že testujeme existenci textu 'Swag Labs', bude nás zajímat pouze prvních cca 7 řádků kódu
+
 ### Funkční test v Playwrightu
 
 Ve složce tests vytvoříme soubor testujNadpis.spec.js, do kterého vložíme kód: <br>
