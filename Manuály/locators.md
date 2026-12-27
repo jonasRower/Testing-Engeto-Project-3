@@ -41,7 +41,7 @@ https://www.saucedemo.com/
 </html>
 ```
 
-### Lokátor pomocí xpath
+### Funkční test v Playwrightu
 
 Ve složce tests vytvoříme soubor testujNadpis.spec.js, do kterého vložíme kód: <br>
 
