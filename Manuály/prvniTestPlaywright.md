@@ -7,7 +7,7 @@ Zapisujeme příkazy do cmd:<br>
 
 Je potřeba mít nainstalované prostředí nodeJs, můžeme postupovat dle stránek níže: <br>
 https://nodejs.org/en/download 
-<br>
+<br><br>
 
 Po instalaci ověříme verzi nodeJs: <br>
 ```cmd
