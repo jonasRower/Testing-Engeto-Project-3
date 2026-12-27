@@ -62,5 +62,19 @@ test('testuj nadpis', async ({ page }) => {
 });
 ```
 
+Spuštěním testu, ověříme, že lokátor máme zadaný správně. Test spustíme v cmd příkazem: <br>
+```cmd
+    npx playwright test testujNadpis.spec.js
+```
+
+Cmd vrátí:
+```cmd
+   Running 1 test using 1 worker
+
+  ok 1 testujNadpis.spec.js:3:1 › testuj nadpis (3.3s)
+
+  1 passed (4.9s)
+```
+
 
 
