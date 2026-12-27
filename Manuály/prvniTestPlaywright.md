@@ -6,7 +6,7 @@ Vygenerujeme a spustíme první test.<br>
 Do cmd zapíšeme:<br>
 
 Ověříme verzi nodeJs: <br>
-```CMD
+```cmd
 node --version
 ```
 
