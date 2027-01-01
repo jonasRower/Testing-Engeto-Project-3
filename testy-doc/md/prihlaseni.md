@@ -54,6 +54,6 @@ Počet tlačítek 'Add to cart' je 6
 
 ## Popis testu - GUI: <br>
 
-Stránky https://www.saucedemo.com, kde se přihlašuje
+Stránky https://www.saucedemo.com, kde se přihlašuje:<br>
 ![saucedemo](https://github.com/jonasRower/Testing-Engeto-Project-3/blob/main/testy-doc/png/swagLabs.png)
 
