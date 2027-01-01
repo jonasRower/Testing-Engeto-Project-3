@@ -129,10 +129,10 @@ pole itemname a sortedNames musí být shodné
 ![saucedemo](https://github.com/jonasRower/Testing-Engeto-Project-3/blob/main/testy-doc/png/swagLabs.png)
 
 - Bod [4.](#4) - Klikne na položku, v rozevíracím seznamu "Name (A to Z)":<br><br>
-![AZ](https://github.com/jonasRower/Testing-Engeto-Project-3/blob/main/testy-doc/png/AZ.png)
+![AZ](https://github.com/jonasRower/Testing-Engeto-Project-3/blob/main/testy-doc/png/lohi.png)
 
 - Bod [5.](#5) - Testuje, zda názvy položek jsou skutečně řazeny v abecedním pořadí, vzestupně:<br><br>
-![AZPol](https://github.com/jonasRower/Testing-Engeto-Project-3/blob/main/testy-doc/png/azpol.png)
+![AZPol](https://github.com/jonasRower/Testing-Engeto-Project-3/blob/main/testy-doc/png/prlohi.png)
 
 <br><br>
 ## Lokátory: <br>
