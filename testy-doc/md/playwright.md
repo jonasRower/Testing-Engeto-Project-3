@@ -13,5 +13,5 @@ https://www.saucedemo.com
 | Název testu     | Popis testu  | Odkaz  |
 | -------- | ------- | --------  | 
 | Přihlášení + počet tlač. | Přihlášení na stránku a testování správného počtu tlačítek 'Add to cart'. | [Přihlášení](https://github.com/jonasRower/Testing-Engeto-Project-3/blob/main/testy-doc/md/prihlaseni.md) |
-| Spočti počet objednávek. | Přihlášení na stránku a testování správného počtu objednávek v košíku. | [Přihlášení](https://github.com/jonasRower/Testing-Engeto-Project-3/blob/main/testy-doc/md/prihlaseni.md) |
+| Spočti počet objednávek. | Přihlášení na stránku a testování správného počtu objednávek v košíku. | [Počet objednávek](https://github.com/jonasRower/Testing-Engeto-Project-3/blob/main/testy-doc/md/pocetObjednavek.md) |
 
