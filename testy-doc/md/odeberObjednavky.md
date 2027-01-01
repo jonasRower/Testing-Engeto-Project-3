@@ -121,7 +121,7 @@ test('spocti pocet objednavek', async ({ page }) => {
 2. <a name="2"></a>Jako "Username" vyplní "standard_user"
 3. <a name="3"></a>Jako "Password" vyplní "secret_sauce"
 4. <a name="4"></a>Po přihlášení klikne na všechny tlačítka 'Add to cart'
-5. <a name="5"></a>Testuje, zda ikona košíku obsahuje číslo 6
+5. <a name="5"></a>Testuje, zda ikona košíku vůbec existuje
 
 <br><br>
 ## Očekávaný výsledek testu: <br>
