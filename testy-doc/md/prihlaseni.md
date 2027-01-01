@@ -7,6 +7,8 @@
 Přihlásí se a spočte počet tlačítek
 <br><br>
 
+prihlasASpoctiPocetTlacitek.spec.js
+
 ## Script testu: <br>
 
 ```javascript
