@@ -1,9 +1,10 @@
 
+
 # Test scénář
 
 <br><br>
 ## Název testu: <br>
-Přihlásí se a klikne na všechny tlačítka 'Add to cart' a otestuje, zda se shoduje s počtem objednávek v košíku.
+Přihlásí se a klikne na všechny tlačítka 'Add to cart' a pak na ně klikne znovu, čímž otestuje, že košík je prázdný. Ikona košíku tedy nemá obsahovat žádné číslo, Jedná se o test negativní.
 
 <br><br>
 ## Spuštění testu: <br>
@@ -19,7 +20,7 @@ Ve složce 'tests', daného projektu, napsat do cmd:
 
 import { test, expect } from '@playwright/test';
 
-//kliknu na vsechna tlacitka "Add to cart" a overim pocet oobjednavek
+//kliknu na vsechna tlacitka "Add to cart" a pak na ně kliknu znovu, čímž je odeberu. V košíku by tedy neměla byt žádná objednavka.
 test('spocti pocet objednavek', async ({ page }) => {
 
     //nacte stranku
@@ -33,7 +34,6 @@ test('spocti pocet objednavek', async ({ page }) => {
     await username.fill('standard_user');
     await password.fill('secret_sauce');
     await loginbutton.click();
-
 
     
     // vrati lokatory vsech tlacitek (uvnitr funkce se vypisuje xpath do konzole)
@@ -52,14 +52,26 @@ test('spocti pocet objednavek', async ({ page }) => {
     await lokatorTlac4.click();
     await lokatorTlac5.click();
     await lokatorTlac6.click();
-    
 
 
+    //odebere objednavky, tim ze na ne klikne znovu
+    await lokatorTlac6.click();
+    await lokatorTlac5.click();
+    await lokatorTlac4.click();
+    await lokatorTlac3.click();
+    await lokatorTlac2.click();
+    await lokatorTlac1.click();
+
+
+    //vrati lokator neexistujicho elementu
     const pathKosik = 'html/body/div/div/div/header/div[1]/div[3]/a/span'
     const xpathKosik = doplnXPath(pathKosik);
     const lokatorKosik = page.locator(xpathKosik);
 
-    await expect(lokatorKosik).toHaveText('6');
+
+
+    // pokud opravdu neexistuje, pak by mel vracet 0
+    await expect(lokatorKosik).toHaveCount(0);
     
 
     //vati lokator tlacitka (a soucasne vypise xpath do konzole)
@@ -182,15 +194,27 @@ Ty se sestavují a vypisují ve funkci:
 
 Klikne na jednotlivá tlačítka dané lokátory, např:
 ```javascript
-       await lokatorTlac1.click();
+    await lokatorTlac1.click();
 ```
 
-Testuje text na lokátoru košíku, který by měl obsahovat text '6'
+Druhým kliknutím na jednotlivá tlačítka dané lokátory, by měl objednávyk odebrat:
 ```javascript
-   await expect(lokatorKosik).toHaveText('6');
+    await lokatorTlac1.click();
+```
+
+Negativní existenci lokátoru zjistí následujícím způsobem:
+```javascript
+   await expect(lokatorKosik).toHaveCount(0);
 ```
 
 Přičemž lokátor košíku je dán její xPath:
+```javascript
+    const pathKosik = 'html/body/div/div/div/header/div[1]/div[3]/a/span'
+```
+
+Jedná se tedy ale o lokátor neexistující
+
+
 ```javascript
     const pathKosik = 'html/body/div/div/div/header/div[1]/div[3]/a/span'
 ```
