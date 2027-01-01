@@ -177,7 +177,7 @@ Počty tlačítek by měly být:
 ![saucedemo](https://github.com/jonasRower/Testing-Engeto-Project-3/blob/main/testy-doc/png/swagLabs.png)
 
 - Bod [4.](#4) - Klikne na 3 tlačítka 'Add to cart':<br><br>
-![butt](https://github.com/jonasRower/Testing-Engeto-Project-3/blob/main/testy-doc/png/AddToCart.png)
+![butt](https://github.com/jonasRower/Testing-Engeto-Project-3/blob/main/testy-doc/png/3.png)
 
 - Bod [5.](#5) - Odklikne jedno tlačítko:<br><br>
 ![pocObj](https://github.com/jonasRower/Testing-Engeto-Project-3/blob/main/testy-doc/png/odklik.png)
