@@ -20,8 +20,7 @@ Ve složce 'tests', daného projektu, napsat do cmd:
 
 import { test, expect } from '@playwright/test';
 
-
-test.only('Vzestupne podle ceny', async ({ page }) => {
+test.only('Sestupne podle ceny', async ({ page }) => {
 
     await page.goto('https://www.saucedemo.com/');
     const username = page.locator('#user-name');
@@ -33,7 +32,7 @@ test.only('Vzestupne podle ceny', async ({ page }) => {
     await loginbutton.click();
 
     
-    await page.selectOption(".product_sort_container", {value : 'lohi'})
+    await page.selectOption(".product_sort_container", {value : 'hilo'})
     await page.waitForTimeout(3000);
 
     const itemname = await page.locator(".inventory_item_price").allTextContents(); 
@@ -54,7 +53,7 @@ test.only('Vzestupne podle ceny', async ({ page }) => {
         var poleSDolary 
 
         poleBezDolaru = odeberZPoleDolary(poleOrig);
-        poleBezDolaru.sort(function(a, b){return a-b});
+        poleBezDolaru.sort(function(a, b){return b-a});
         poleSDolary = pridejKPoliDolary(poleBezDolaru);
 
         seradPoleSDolary = poleSDolary;
@@ -102,6 +101,7 @@ test.only('Vzestupne podle ceny', async ({ page }) => {
 
 });
 
+
 ```
 <br><br>
 ## Popis testu: <br>
@@ -109,15 +109,15 @@ test.only('Vzestupne podle ceny', async ({ page }) => {
 1. <a name="1"></a>Přihlásí se na stránky: https://www.saucedemo.com/
 2. <a name="2"></a>Jako "Username" vyplní "standard_user"
 3. <a name="3"></a>Jako "Password" vyplní "secret_sauce"
-4. <a name="4"></a>Po přihlášení vybere z rozevíracího seznamu položku "Price (low to high)".
-5. <a name="5"></a>Testuje, zda ceny položek jsou řazeny, v pořadí, vzestupném.
+4. <a name="4"></a>Po přihlášení vybere z rozevíracího seznamu položku "Price (high to low)".
+5. <a name="5"></a>Testuje, zda ceny položek jsou řazeny, v pořadí, sestupném.
 
 <br><br>
 ## Očekávaný výsledek testu: <br>
 
 pole itemname a sortedNames musí být shodné
 - itemname obsahuje názvy položek načtené na stránce
-- sortedNames obsahuje seřazené názvy, vzestupně
+- sortedNames obsahuje seřazené názvy, sestupně
 
 ```javascript
     await expect(itemname).toEqual(sortedItems);
