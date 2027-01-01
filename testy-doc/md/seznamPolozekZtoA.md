@@ -9,7 +9,7 @@ Přihlásí se, v rozevíracím seznamu vybere položku "Name (Z to A)" a ověř
 ## Spuštění testu: <br>
 Ve složce 'tests', daného projektu, napsat do cmd:
 ```cmd
-    npx playwright test seznamPolozekZtoA.spec.spec.js
+    npx playwright test seznamPolozekZtoA.spec.js
 ```
 
 <br><br>
