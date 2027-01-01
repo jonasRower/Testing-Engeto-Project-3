@@ -3,15 +3,17 @@
 
 ## Testovací rozhraní: <br>
 Playwright - Javascript
+<br><br>
 
 ## Stránky: <br>
 https://www.saucedemo.com
+<br><br>
 
 ## Název testu: <br>
 Přihlásí se a spočte počet tlačítek
+<br><br>
 
 ## Script testu v jazyce Javascript: <br>
-Test vypadá následovně:<br>
 
 ```javascript
 
