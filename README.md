@@ -10,7 +10,20 @@ Napište tři automatizované testy pomocí frameworku Playwright.Vyberte si lib
 
 P.S. Pokud se někdo cítí jistěji v jiném programovacím jazyce, může ho použít. Jedinou podmínkou je použití frameworku Playwright.
 
-### -> Použil jsem Playwright, ale v jazyce Javascript
+### -> Použil jsem Playwright, ale v jazyce Javascript <br><br>
+
+Instalace a vytvoření prvního testu v Playwright - Javascript
+[prvni test](https://github.com/jonasRower/Testing-Engeto-Project-3/blob/main/Manu%C3%A1ly/prvniTestPlaywright.md)
+
+Způsoby jak lokalizovat elementy
+[lokatory](https://github.com/jonasRower/Testing-Engeto-Project-3/blob/main/Manu%C3%A1ly/locators.md)
+
+Testovací scénáře
+[scénáře](https://github.com/jonasRower/Testing-Engeto-Project-3/blob/main/testy-doc/md/playwright.md)
+
+Testovací skripty
+[skripty](https://github.com/jonasRower/Testing-Engeto-Project-3/tree/main/Playwright_javascript/tests)
+
 
 
 Stránky se připravují.<br>
