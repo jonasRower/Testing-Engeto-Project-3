@@ -102,13 +102,17 @@ test('spocti pocet objednavek', async ({ page }) => {
 1. <a name="1"></a>Přihlásí se na stránky: https://www.saucedemo.com/
 2. <a name="2"></a>Jako "Username" vyplní "standard_user"
 3. <a name="3"></a>Jako "Password" vyplní "secret_sauce"
-4. <a name="4"></a>Po přihlášení spočítá počet tlačítek, které mají popis 'Add to cart'
+4. <a name="4"></a>Po přihlášení klikne na všechny tlačítka 'Add to cart'
+5. <a name="5"></a>Testuje, zda ikona košíku obsahuje číslo 6
 
 
 ## Očekávaný výsledek testu: <br>
 
-Počet tlačítek 'Add to cart' je 6
+Ikona košíku musí obsahovat číslo 6
 
+```javascript
+    await expect(lokatorKosik).toHaveText('6');
+```
 
 ## Popis testu - GUI: <br>
 
@@ -118,6 +122,7 @@ Počet tlačítek 'Add to cart' je 6
 - Bod [4.](#4) - Očekávaný počet tlačítek 'Add to cart' je 6:<br><br>
 ![butt](https://github.com/jonasRower/Testing-Engeto-Project-3/blob/main/testy-doc/png/AddToCart.png)
 
+![pocObj](https://github.com/jonasRower/Testing-Engeto-Project-3/blob/main/testy-doc/png/pocetObjednavek.png)
 
 ## Lokátory: <br>
 Lokátory Username, Password a Login-button
