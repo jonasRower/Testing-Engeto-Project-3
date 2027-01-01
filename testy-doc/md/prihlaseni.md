@@ -7,7 +7,7 @@ https://www.saucedemo.com
 ## Přihlásí se a spočte počet tlačítek
 
 ```javascript
-{
+
     import { test, expect } from '@playwright/test';
 
     test('prihlas se a spocti pocet tlacitek', async ({ page }) => {
@@ -27,5 +27,5 @@ https://www.saucedemo.com
     await expect(lokator).toHaveCount(ocekavany_pocet_tlacitek);
 
 });
-}
+
 ```
