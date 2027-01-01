@@ -195,4 +195,6 @@ Přičemž lokátor košíku je dán její xPath:
 ```javascript
     const pathKosik = 'html/body/div/div/div/header/div[1]/div[3]/a/span'
 ```
+Což by mělo odpovídat umístění zde:
+![lokKosik](https://github.com/jonasRower/Testing-Engeto-Project-3/blob/main/testy-doc/png/lokKosik.png)
 
