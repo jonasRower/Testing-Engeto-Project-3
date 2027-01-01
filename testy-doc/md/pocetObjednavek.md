@@ -7,6 +7,12 @@
 Přihlásí se a klikne na všechny tlačítka 'Add to cart' a otestuje, zda se shoduje s počtem objednávek v košíku.
 <br><br>
 
+## Spuštění testu: <br>
+Ve složce 'tests', daného projektu, napsat do cmd:
+```cmd
+    npx playwright test odeberObjednavky.spec.js
+```
+
 ## Script testu: <br>
 
 ```javascript
