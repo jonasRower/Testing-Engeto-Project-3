@@ -60,3 +60,8 @@ Počet tlačítek 'Add to cart' je 6
 - Bod [4.](#4) - Očekávaný počet tlačítek 'Add to cart' je 6
 ![butt](https://github.com/jonasRower/Testing-Engeto-Project-3/blob/main/testy-doc/png/AddToCart.png)
 
+
+## Lokátory: <br>
+Lokátory Username, Password a Login-button
+[lok](https://github.com/jonasRower/Testing-Engeto-Project-3/blob/main/testy-doc/png/lokPrihl.png)
+
