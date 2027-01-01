@@ -127,6 +127,49 @@ Ikona košíku musí obsahovat číslo 6
 
 
 ## Lokátory: <br>
-Lokátory Username, Password a Login-button
-![lok](https://github.com/jonasRower/Testing-Engeto-Project-3/blob/main/testy-doc/png/lokPrihl.png)
 
+Volání funkce, např:
+```javascript
+    const lokatorTlac1 = vratLokatorTlacitka(1, page);
+```
+
+znamená, že sestaví xpath, dle indexu, vytvoří lokátor a ten následně vrátí
+
+Na konzoli, pak vypisuje xPath jednotlivých tlačítek:
+```cmd
+xPath tlacitka 1 je :
+xpath=//html/body/div/div/div/div/div/div/div/div[1]/div[2]/div[2]/button
+
+xPath tlacitka 2 je :
+xpath=//html/body/div/div/div/div/div/div/div/div[2]/div[2]/div[2]/button
+
+xPath tlacitka 3 je :
+xpath=//html/body/div/div/div/div/div/div/div/div[3]/div[2]/div[2]/button
+
+xPath tlacitka 4 je :
+xpath=//html/body/div/div/div/div/div/div/div/div[4]/div[2]/div[2]/button
+
+xPath tlacitka 5 je :
+xpath=//html/body/div/div/div/div/div/div/div/div[5]/div[2]/div[2]/button
+
+xPath tlacitka 6 je :
+xpath=//html/body/div/div/div/div/div/div/div/div[6]/div[2]/div[2]/button
+```
+
+Ty se sestavují a vypisují ve funkci:
+```javascript
+    //vati lokator tlacitka (a soucasne vypise xpath do konzole)
+    function vratLokatorTlacitka(indexTlacitka, page){
+
+        //zjisti x path a vypise ji
+        const xpathTlacitka = vratXpathTlacitka(indexTlacitka);
+
+        //vypise xpath do konzole
+        console.log("\nxPath tlacitka " + indexTlacitka + " je :\n" + xpathTlacitka)
+
+        const lokatorTlac1 = page.locator(xpathTlacitka);
+        
+        return(lokatorTlac1);
+
+    }
+```
