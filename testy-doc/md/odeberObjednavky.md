@@ -117,20 +117,22 @@ test('spocti pocet objednavek', async ({ page }) => {
 <br><br>
 ## Popis testu: <br>
 
-1. <a name="1"></a>Přihlásí se na stránky: https://www.saucedemo.com/
-2. <a name="2"></a>Jako "Username" vyplní "standard_user"
-3. <a name="3"></a>Jako "Password" vyplní "secret_sauce"
-4. <a name="4"></a>Po přihlášení klikne na všechny tlačítka 'Add to cart'
-5. <a name="5"></a>Testuje, zda ikona košíku vůbec existuje
+1. <a name="1"></a>Přihlásí se na stránky: https://www.saucedemo.com/.
+2. <a name="2"></a>Jako "Username" vyplní "standard_user".
+3. <a name="3"></a>Jako "Password" vyplní "secret_sauce".
+4. <a name="4"></a>Po přihlášení klikne na všechny tlačítka 'Add to cart'.
+5. <a name="4"></a>klikne na všechny tlačítka 'Add to cart' znovu, čímž počet objednávek postupně sníží.
+6. <a name="5"></a>Testuje neexistenci čísla u ikony košíku.
 
 <br><br>
 ## Očekávaný výsledek testu: <br>
 
-Ikona košíku musí obsahovat číslo 6
+Počet lokátorů čísel u ikony košíku je = 0
 
 ```javascript
-    await expect(lokatorKosik).toHaveText('6');
+    await expect(lokatorKosik).toHaveCount(0);
 ```
+
 <br><br>
 ## Popis testu - GUI: <br>
 
