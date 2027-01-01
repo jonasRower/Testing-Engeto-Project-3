@@ -9,7 +9,7 @@ Přihlásí se a klikne na všechny tlačítka 'Add to cart' a otestuje, zda se 
 ## Spuštění testu: <br>
 Ve složce 'tests', daného projektu, napsat do cmd:
 ```cmd
-    npx playwright test spoctiPocetObjednavek.spec.js
+    npx playwright test pocetTlacRemoveAdd.spec.js
 ```
 
 <br><br>
