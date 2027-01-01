@@ -4,7 +4,7 @@
 
 
 ## Název testu: <br>
-Přihlásí se klikne na všechny tlačítka 'Add to cart' a otestuje, zda se shoduje s počtem objednávek v košílu.
+Přihlásí se a klikne na všechny tlačítka 'Add to cart' a otestuje, zda se shoduje s počtem objednávek v košíku.
 <br><br>
 
 ## Script testu: <br>
