@@ -138,4 +138,4 @@ pole itemname a sortedNames musí být shodné
 ## Lokátory: <br>
 
 Lokátor popisu položky, je dán třídou:
-![lokPop](https://github.com/jonasRower/Testing-Engeto-Project-3/blob/main/testy-doc/png/invitprice.png)
+![lokPop](https://github.com/jonasRower/Testing-Engeto-Project-3/blob/main/testy-doc/png/invitprice1.png)
