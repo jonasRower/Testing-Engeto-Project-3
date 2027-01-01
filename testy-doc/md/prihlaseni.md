@@ -4,7 +4,7 @@
 Stránky:<br>
 https://www.saucedemo.com
 
-#& Přihlásí se a spočte počet tlačítek
+## Přihlásí se a spočte počet tlačítek
 
 ```javascript
 {
