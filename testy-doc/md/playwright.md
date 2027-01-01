@@ -10,7 +10,7 @@ https://www.saucedemo.com
 <br><br>
 
 ## Scénáře:
-| Název testu     | Popis testu  | Odkaz  | Testovací skript  |
+| Název testu     | Popis testu  | Odkaz doc  | Testovací skript  |
 | -------- | ------- | --------  | --------  |  
 | Přihlášení + počet tlač. | Přihlášení na stránku a testování správného počtu tlačítek 'Add to cart'. | [Přihlášení](https://github.com/jonasRower/Testing-Engeto-Project-3/blob/main/testy-doc/md/prihlaseni.md) | [skript](https://github.com/jonasRower/Testing-Engeto-Project-3/blob/main/Playwright_javascript/tests/prihlasASpoctiPocetTlacitek.spec.js) |
 | Spočti počet objednávek. | Přihlášení na stránku a testování správného počtu objednávek v košíku. | [Počet objednávek](https://github.com/jonasRower/Testing-Engeto-Project-3/blob/main/testy-doc/md/pocetObjednavek.md) |  [skript](https://github.com/jonasRower/Testing-Engeto-Project-3/blob/main/Playwright_javascript/tests/spoctiPocetObjednavek.spec.js) |
