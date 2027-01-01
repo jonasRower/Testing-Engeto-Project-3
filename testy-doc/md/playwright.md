@@ -18,8 +18,8 @@ https://www.saucedemo.com
 | Testuje počet tlačítek 'Add to cart' a 'Remove'. | Přihlášení na stránku, přidání 3 objednávek a odebrání 1. Testuji počet tlačítek 'Add to cart' a 'Remove'. | [Počet 'Add to cart' a 'Remove'](https://github.com/jonasRower/Testing-Engeto-Project-3/blob/main/testy-doc/md/pocetTlacRemoveAdd.md) |
 | Položky řazeny dle názvu, vzestupně. | Po přihlášení kliknu na "Name (A to Z) a testuji pořadí položek - vzestupně. | [Počet 'Add to cart' a 'Remove'](https://github.com/jonasRower/Testing-Engeto-Project-3/blob/main/testy-doc/md/pocetTlacRemoveAdd.md) |
 | Položky řazeny dle názvu, sestupně. | Po přihlášení kliknu na "Name (Z to A) a testuji pořadí položek - sestupně. | [Počet 'Add to cart' a 'Remove'](https://github.com/jonasRower/Testing-Engeto-Project-3/blob/main/testy-doc/md/pocetTlacRemoveAdd.md) |
-| Ceny položek řazeny, vzestupně. | Přihlášení na stránku, přidání 3 objednávek a odebrání 1. Testuji počet tlačítek 'Add to cart' a 'Remove'. | [Počet 'Add to cart' a 'Remove'](https://github.com/jonasRower/Testing-Engeto-Project-3/blob/main/testy-doc/md/pocetTlacRemoveAdd.md) |
-| Ceny položek řazeny, sestupně. | Přihlášení na stránku, přidání 3 objednávek a odebrání 1. Testuji počet tlačítek 'Add to cart' a 'Remove'. | [Počet 'Add to cart' a 'Remove'](https://github.com/jonasRower/Testing-Engeto-Project-3/blob/main/testy-doc/md/pocetTlacRemoveAdd.md) |
+| Ceny položek řazeny, vzestupně. | Po přihlášení kliknu na "Price (low to high) a testuji pořadí položek dle ceny - vzestupně. | [Počet 'Add to cart' a 'Remove'](https://github.com/jonasRower/Testing-Engeto-Project-3/blob/main/testy-doc/md/pocetTlacRemoveAdd.md) |
+| Ceny položek řazeny, sestupně. | Po přihlášení kliknu na "Price (high to low) a testuji pořadí položek dle ceny - sestupně. | [Počet 'Add to cart' a 'Remove'](https://github.com/jonasRower/Testing-Engeto-Project-3/blob/main/testy-doc/md/pocetTlacRemoveAdd.md) |
 
 
 
