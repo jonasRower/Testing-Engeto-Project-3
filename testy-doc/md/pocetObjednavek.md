@@ -194,18 +194,23 @@ Ty se sestavují a vypisují ve funkci:
 
 Klikne na jednotlivá tlačítka dané lokátory, např:
 ```javascript
-       await lokatorTlac1.click();
+    await lokatorTlac1.click();
 ```
 
-Testuje text na lokátoru košíku, který by měl obsahovat text '6'
+Druhým kliknutím na jednotlivá tlačítka dané lokátory, by měl objednávyk odebrat:
 ```javascript
-   await expect(lokatorKosik).toHaveText('6');
+    await lokatorTlac1.click();
+```
+
+Negativní existenci lokátoru zjistí následujícím způsobem:
+```javascript
+   await expect(lokatorKosik).toHaveCount(0);
 ```
 
 Přičemž lokátor košíku je dán její xPath:
 ```javascript
     const pathKosik = 'html/body/div/div/div/header/div[1]/div[3]/a/span'
 ```
-Což by mělo odpovídat umístění zde:
-![lokKosik](https://github.com/jonasRower/Testing-Engeto-Project-3/blob/main/testy-doc/png/lokKosik.png)
+
+Jedná se tedy ale o lokátor neexistující
 
