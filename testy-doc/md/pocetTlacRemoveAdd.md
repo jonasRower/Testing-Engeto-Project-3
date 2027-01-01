@@ -200,20 +200,13 @@ Na konzoli, pak vypisuje xPath jednotlivých tlačítek:
 xPath tlacitka 1 je :
 xpath=//html/body/div/div/div/div/div/div/div/div[1]/div[2]/div[2]/button
 
-xPath tlacitka 2 je :
-xpath=//html/body/div/div/div/div/div/div/div/div[2]/div[2]/div[2]/button
+toto tlacitko(nize), pridava a pak jeste odebira.
 
 xPath tlacitka 3 je :
 xpath=//html/body/div/div/div/div/div/div/div/div[3]/div[2]/div[2]/button
 
 xPath tlacitka 4 je :
 xpath=//html/body/div/div/div/div/div/div/div/div[4]/div[2]/div[2]/button
-
-xPath tlacitka 5 je :
-xpath=//html/body/div/div/div/div/div/div/div/div[5]/div[2]/div[2]/button
-
-xPath tlacitka 6 je :
-xpath=//html/body/div/div/div/div/div/div/div/div[6]/div[2]/div[2]/button
 ```
 
 Ty se sestavují a vypisují ve funkci:
@@ -234,19 +227,30 @@ Ty se sestavují a vypisují ve funkci:
     }
 ```
 
-Klikne na jednotlivá tlačítka dané lokátory, např:
+Klikne na 3 tlačítka dané lokátory, např:
 ```javascript
-       await lokatorTlac1.click();
+    await lokatorTlac1.click();
+    await lokatorTlac2.click();
+    await lokatorTlac3.click();  
 ```
 
-Testuje text na lokátoru košíku, který by měl obsahovat text '6'
+A pak jedno tlačítko ještě jednou, čímž ho odklikne.
 ```javascript
-   await expect(lokatorKosik).toHaveText('6');
+    await lokatorTlac2.click();
 ```
 
-Přičemž lokátor košíku je dán její xPath:
+Vyfiltruje si lokátory dle názvu tlačítek a zjistí jejich počty
 ```javascript
-    const pathKosik = 'html/body/div/div/div/header/div[1]/div[3]/a/span'
+    //zjisti lokator dle nazvu tlacitka
+    const lokatorAddToCart = page.getByRole('button').filter({ hasText:'Add to cart'});
+    const lokatorRemove = page.getByRole('button').filter({ hasText:'Remove'});
+
+    const pocetAddToCartExp = 4;
+    const pocetRemove = 2
+
+
+    // testuje pocet tlacitek s jednotlivymi napisy
+    await expect(lokatorAddToCart).toHaveCount(pocetAddToCartExp);
+    await expect(lokatorRemove).toHaveCount(pocetRemove);
 ```
-Což by mělo odpovídat umístění zde:
-![lokKosik](https://github.com/jonasRower/Testing-Engeto-Project-3/blob/main/testy-doc/png/lokKosik.png)
+
