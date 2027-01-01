@@ -120,7 +120,7 @@ pole itemname a sortedNames musí být shodné
 - sortedNames obsahuje seřazené názvy, vzestupně
 
 ```javascript
-    await expect(itemname).toEqual(sortedNames);
+    await expect(itemname).toEqual(sortedItems);
 ```
 <br><br>
 ## Popis testu - GUI: <br>
