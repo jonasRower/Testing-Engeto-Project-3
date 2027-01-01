@@ -6,6 +6,8 @@ https://www.saucedemo.com
 
 ## Přihlásí se a spočte počet tlačítek
 
+Test vypadá následovně:<br>
+
 ```javascript
 
     import { test, expect } from '@playwright/test';
