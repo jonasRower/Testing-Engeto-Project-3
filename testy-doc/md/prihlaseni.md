@@ -63,5 +63,5 @@ Počet tlačítek 'Add to cart' je 6
 
 ## Lokátory: <br>
 Lokátory Username, Password a Login-button
-[lok](https://github.com/jonasRower/Testing-Engeto-Project-3/blob/main/testy-doc/png/lokPrihl.png)
+![lok](https://github.com/jonasRower/Testing-Engeto-Project-3/blob/main/testy-doc/png/lokPrihl.png)
 
