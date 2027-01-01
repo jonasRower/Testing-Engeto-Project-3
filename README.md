@@ -12,6 +12,15 @@ P.S. Pokud se někdo cítí jistěji v jiném programovacím jazyce, může ho p
 
 ### -> Použil jsem Playwright, ale v jazyce Javascript <br><br>
 
+
+### Testy
+Testovací scénáře
+[scénáře](https://github.com/jonasRower/Testing-Engeto-Project-3/blob/main/testy-doc/md/playwright.md)
+
+Testovací skripty
+[skripty](https://github.com/jonasRower/Testing-Engeto-Project-3/tree/main/Playwright_javascript/tests)
+
+<br><br>
 ### Instalace
 Instalace a vytvoření prvního testu v Playwright - Javascript
 [prvni test](https://github.com/jonasRower/Testing-Engeto-Project-3/blob/main/Manu%C3%A1ly/prvniTestPlaywright.md)
@@ -21,12 +30,4 @@ Způsoby jak lokalizovat elementy
 
 Oficiální dokumentace pro Playwright je zde:
 [Playwright](https://playwright.dev/docs/intro)
-
-<br><br>
-### Testy
-Testovací scénáře
-[scénáře](https://github.com/jonasRower/Testing-Engeto-Project-3/blob/main/testy-doc/md/playwright.md)
-
-Testovací skripty
-[skripty](https://github.com/jonasRower/Testing-Engeto-Project-3/tree/main/Playwright_javascript/tests)
 
