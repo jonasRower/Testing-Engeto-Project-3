@@ -60,16 +60,20 @@ test.only('Nazvy polozek A - Z', async ({ page }) => {
 1. <a name="1"></a>Přihlásí se na stránky: https://www.saucedemo.com/
 2. <a name="2"></a>Jako "Username" vyplní "standard_user"
 3. <a name="3"></a>Jako "Password" vyplní "secret_sauce"
-4. <a name="4"></a>Po přihlášení klikne na všechny tlačítka 'Add to cart'
-5. <a name="5"></a>Testuje, zda ikona košíku obsahuje číslo 6
+4. <a name="4"></a>Po přihlášení vybere z rozevíracího seznamu položku "Name (A to Z)".
+5. <a name="5"></a>Testuje, zda názvy položek jsou řazeny, v abecedním pořadí, vzestupném.
 
 <br><br>
 ## Očekávaný výsledek testu: <br>
 
 Ikona košíku musí obsahovat číslo 6
 
+pole itemname a sortedNames musí být shodné
+- itemname obsahuje názvy položek načtené na stránce
+- sortedNames obsahuje seřazené názvy, vzestupně
+
 ```javascript
-    await expect(lokatorKosik).toHaveText('6');
+    await expect(itemname).toEqual(sortedNames);
 ```
 <br><br>
 ## Popis testu - GUI: <br>
@@ -77,74 +81,15 @@ Ikona košíku musí obsahovat číslo 6
 - Bod [1.-3.](#1) - Stránky https://www.saucedemo.com, kde se přihlašuje:<br><br>
 ![saucedemo](https://github.com/jonasRower/Testing-Engeto-Project-3/blob/main/testy-doc/png/swagLabs.png)
 
-- Bod [4.](#4) - Klikne na všechna tlačítka 'Add to cart':<br><br>
-![butt](https://github.com/jonasRower/Testing-Engeto-Project-3/blob/main/testy-doc/png/AddToCart.png)
+- Bod [4.](#4) - Klikne na položku, v rozevíracím seznamu "Name (A to Z)":<br><br>
+![AZ](https://github.com/jonasRower/Testing-Engeto-Project-3/blob/main/testy-doc/png/AZ.png)
 
-- Bod [5.](#5) - Testuje, zda ikona košíku obsahuje číslo 6:<br><br>
-![pocObj](https://github.com/jonasRower/Testing-Engeto-Project-3/blob/main/testy-doc/png/pocetObjednavek.png)
+- Bod [5.](#5) - Testuje, zda názvy položek jsou skutečně řazeny v abecedním pořadí, vzestupně:<br><br>
+![AZPol](https://github.com/jonasRower/Testing-Engeto-Project-3/blob/main/testy-doc/png/azpol.png)
 
 <br><br>
 ## Lokátory: <br>
 
-Volání funkce, např:
-```javascript
-    const lokatorTlac1 = vratLokatorTlacitka(1, page);
-```
+Lokátor popisu položky, je dán třídou:
+![lokPop][(https://github.com/jonasRower/Testing-Engeto-Project-3/blob/main/testy-doc/png/invitname.png)
 
-znamená, že sestaví xpath, dle indexu, vytvoří lokátor a ten následně vrátí
-
-Na konzoli, pak vypisuje xPath jednotlivých tlačítek:
-```cmd
-xPath tlacitka 1 je :
-xpath=//html/body/div/div/div/div/div/div/div/div[1]/div[2]/div[2]/button
-
-xPath tlacitka 2 je :
-xpath=//html/body/div/div/div/div/div/div/div/div[2]/div[2]/div[2]/button
-
-xPath tlacitka 3 je :
-xpath=//html/body/div/div/div/div/div/div/div/div[3]/div[2]/div[2]/button
-
-xPath tlacitka 4 je :
-xpath=//html/body/div/div/div/div/div/div/div/div[4]/div[2]/div[2]/button
-
-xPath tlacitka 5 je :
-xpath=//html/body/div/div/div/div/div/div/div/div[5]/div[2]/div[2]/button
-
-xPath tlacitka 6 je :
-xpath=//html/body/div/div/div/div/div/div/div/div[6]/div[2]/div[2]/button
-```
-
-Ty se sestavují a vypisují ve funkci:
-```javascript
-    //vati lokator tlacitka (a soucasne vypise xpath do konzole)
-    function vratLokatorTlacitka(indexTlacitka, page){
-
-        //zjisti x path a vypise ji
-        const xpathTlacitka = vratXpathTlacitka(indexTlacitka);
-
-        //vypise xpath do konzole
-        console.log("\nxPath tlacitka " + indexTlacitka + " je :\n" + xpathTlacitka)
-
-        const lokatorTlac1 = page.locator(xpathTlacitka);
-        
-        return(lokatorTlac1);
-
-    }
-```
-
-Klikne na jednotlivá tlačítka dané lokátory, např:
-```javascript
-       await lokatorTlac1.click();
-```
-
-Testuje text na lokátoru košíku, který by měl obsahovat text '6'
-```javascript
-   await expect(lokatorKosik).toHaveText('6');
-```
-
-Přičemž lokátor košíku je dán její xPath:
-```javascript
-    const pathKosik = 'html/body/div/div/div/header/div[1]/div[3]/a/span'
-```
-Což by mělo odpovídat umístění zde:
-![lokKosik](https://github.com/jonasRower/Testing-Engeto-Project-3/blob/main/testy-doc/png/lokKosik.png)
