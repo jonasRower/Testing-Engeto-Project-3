@@ -16,10 +16,10 @@ https://www.saucedemo.com
 | Spočti počet objednávek. | Přihlášení na stránku a testování správného počtu objednávek v košíku. | [Počet objednávek](https://github.com/jonasRower/Testing-Engeto-Project-3/blob/main/testy-doc/md/pocetObjednavek.md) |
 | Neexistující počet objednávek. | Přihlášení na stránku, přidání a odebrání počtu objednávek. Následně testuji, zda v košíku není žádná objednávka. | [Odeber objednávky](https://github.com/jonasRower/Testing-Engeto-Project-3/blob/main/testy-doc/md/odeberObjednavky.md) |
 | Testuje počet tlačítek 'Add to cart' a 'Remove'. | Přihlášení na stránku, přidání 3 objednávek a odebrání 1. Testuji počet tlačítek 'Add to cart' a 'Remove'. | [Počet 'Add to cart' a 'Remove'](https://github.com/jonasRower/Testing-Engeto-Project-3/blob/main/testy-doc/md/pocetTlacRemoveAdd.md) |
-| Položky řazeny dle názvu, vzestupně. | Po přihlášení kliknu na "Name (A to Z) a testuji pořadí položek - vzestupně. | [Počet 'Add to cart' a 'Remove'](https://github.com/jonasRower/Testing-Engeto-Project-3/blob/main/testy-doc/md/pocetTlacRemoveAdd.md) |
-| Položky řazeny dle názvu, sestupně. | Po přihlášení kliknu na "Name (Z to A) a testuji pořadí položek - sestupně. | [Počet 'Add to cart' a 'Remove'](https://github.com/jonasRower/Testing-Engeto-Project-3/blob/main/testy-doc/md/pocetTlacRemoveAdd.md) |
-| Ceny položek řazeny, vzestupně. | Po přihlášení kliknu na "Price (low to high) a testuji pořadí položek dle ceny - vzestupně. | [Počet 'Add to cart' a 'Remove'](https://github.com/jonasRower/Testing-Engeto-Project-3/blob/main/testy-doc/md/pocetTlacRemoveAdd.md) |
-| Ceny položek řazeny, sestupně. | Po přihlášení kliknu na "Price (high to low) a testuji pořadí položek dle ceny - sestupně. | [Počet 'Add to cart' a 'Remove'](https://github.com/jonasRower/Testing-Engeto-Project-3/blob/main/testy-doc/md/pocetTlacRemoveAdd.md) |
+| Položky řazeny dle názvu, vzestupně. | Po přihlášení kliknu na "Name (A to Z) a testuji pořadí položek - vzestupně. | [Name(A to Z)](https://github.com/jonasRower/Testing-Engeto-Project-3/blob/main/testy-doc/md/seznamPolozekAtoZ.md) |
+| Položky řazeny dle názvu, sestupně. | Po přihlášení kliknu na "Name (Z to A) a testuji pořadí položek - sestupně. | [Name(Z to A)](https://github.com/jonasRower/Testing-Engeto-Project-3/blob/main/testy-doc/md/seznamPolozekZtoA.md) |
+| Ceny položek řazeny, vzestupně. | Po přihlášení kliknu na "Price (low to high) a testuji pořadí položek dle ceny - vzestupně. | [Price(low to high)](https://github.com/jonasRower/Testing-Engeto-Project-3/blob/main/testy-doc/md/cenaVzestupne.md) |
+| Ceny položek řazeny, sestupně. | Po přihlášení kliknu na "Price (high to low) a testuji pořadí položek dle ceny - sestupně. | [Price(high to low)](https://github.com/jonasRower/Testing-Engeto-Project-3/blob/main/testy-doc/md/cenaSestupne.md) |
 
 
 
