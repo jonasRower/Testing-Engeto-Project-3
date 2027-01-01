@@ -5,7 +5,7 @@
 
 ## Název testu: <br>
 Přihlásí se a spočte počet tlačítek
-<br><br><br><br>
+<br><br><br>
 
 ## Spuštění testu: <br>
 Ve složce 'tests', daného projektu, napsat do cmd:
@@ -39,7 +39,7 @@ Ve složce 'tests', daného projektu, napsat do cmd:
 });
 
 ```
-
+<br><br>
 ## Popis testu: <br>
 
 1. <a name="1"></a>Přihlásí se na stránky: https://www.saucedemo.com/
@@ -47,12 +47,12 @@ Ve složce 'tests', daného projektu, napsat do cmd:
 3. <a name="3"></a>Jako "Password" vyplní "secret_sauce"
 4. <a name="4"></a>Po přihlášení spočítá počet tlačítek, které mají popis 'Add to cart'
 
-
+<br><br>
 ## Očekávaný výsledek testu: <br>
 
 Počet tlačítek 'Add to cart' je 6
 
-
+<br><br>
 ## Popis testu - GUI: <br>
 
 - Bod [1.-3.](#1) - Stránky https://www.saucedemo.com, kde se přihlašuje:<br><br>
@@ -61,7 +61,7 @@ Počet tlačítek 'Add to cart' je 6
 - Bod [4.](#4) - Očekávaný počet tlačítek 'Add to cart' je 6:<br><br>
 ![butt](https://github.com/jonasRower/Testing-Engeto-Project-3/blob/main/testy-doc/png/AddToCart.png)
 
-
+<br><br>
 ## Lokátory: <br>
 Lokátory Username, Password a Login-button
 ![lok](https://github.com/jonasRower/Testing-Engeto-Project-3/blob/main/testy-doc/png/lokPrihl.png)
