@@ -12,6 +12,5 @@ https://www.saucedemo.com
 ## Scénáře:
 | Název testu     | Popis testu  | Odkaz  |
 | -------- | ------- | --------  | 
-| Rozdílné názvy atributu | id | id  |
+| Přihlášení + počet tlač. | Přihlášení na stránku a testování správného počtu tlačítek 'Add to cart' | [Přihlášení](https://github.com/jonasRower/Testing-Engeto-Project-3/blob/main/testy-doc/md/prihlaseni.md) |
 
-[Přihlášení](https://github.com/jonasRower/Testing-Engeto-Project-3/blob/main/testy-doc/md/prihlaseni.md)
