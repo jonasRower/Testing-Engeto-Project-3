@@ -3,7 +3,7 @@
 
 <br><br>
 ## Název testu: <br>
-Přihlásí se a klikne na všechny tlačítka 'Add to cart' a otestuje, zda se shoduje s počtem objednávek v košíku.
+Testuje počet tlačítek 'Add to cart' a 'Remove'.
 
 <br><br>
 ## Spuštění testu: <br>
