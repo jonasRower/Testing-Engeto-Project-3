@@ -119,10 +119,12 @@ Ikona košíku musí obsahovat číslo 6
 - Bod [1.-3.](#1) - Stránky https://www.saucedemo.com, kde se přihlašuje:<br><br>
 ![saucedemo](https://github.com/jonasRower/Testing-Engeto-Project-3/blob/main/testy-doc/png/swagLabs.png)
 
-- Bod [4.](#4) - Očekávaný počet tlačítek 'Add to cart' je 6:<br><br>
+- Bod [4.](#4) - Klikne na všechna tlačítka 'Add to cart':<br><br>
 ![butt](https://github.com/jonasRower/Testing-Engeto-Project-3/blob/main/testy-doc/png/AddToCart.png)
 
+- Bod [5.](#5) - Testuje, zda ikona košíku obsahuje číslo 6:<br><br>
 ![pocObj](https://github.com/jonasRower/Testing-Engeto-Project-3/blob/main/testy-doc/png/pocetObjednavek.png)
+
 
 ## Lokátory: <br>
 Lokátory Username, Password a Login-button
