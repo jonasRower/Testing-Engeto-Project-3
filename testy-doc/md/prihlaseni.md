@@ -1,11 +1,16 @@
 
 # Test scénář
 
-Stránky:<br>
+## Testovací rozhraní: <br>
+Playwright - Javascript
+
+## Stránky: <br>
 https://www.saucedemo.com
 
-## Přihlásí se a spočte počet tlačítek
+## Název testu: <br>
+Přihlásí se a spočte počet tlačítek
 
+## Script testu v jazyce Javascript: <br>
 Test vypadá následovně:<br>
 
 ```javascript
@@ -31,3 +36,5 @@ Test vypadá následovně:<br>
 });
 
 ```
+
+
