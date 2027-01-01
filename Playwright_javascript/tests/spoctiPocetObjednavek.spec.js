@@ -83,4 +83,3 @@ test('spocti pocet objednavek', async ({ page }) => {
 });
 
 
-//await expect(page.locator('#neexistujici-prvek')).toHaveCount(0);

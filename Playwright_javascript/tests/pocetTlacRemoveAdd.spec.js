@@ -1,7 +1,7 @@
 import { test, expect } from '@playwright/test';
 
 //spocitam pocet tlacitek remove / nebo Add to Cart
-test('spocti pocet objednavek', async ({ page }) => {
+test('spocti pocet tlacitek "Add to cart" a "Remove"', async ({ page }) => {
 
     //nacte stranku
     await page.goto('https://www.saucedemo.com/');
