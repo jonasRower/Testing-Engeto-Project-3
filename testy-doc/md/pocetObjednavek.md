@@ -35,7 +35,6 @@ test('spocti pocet objednavek', async ({ page }) => {
     await password.fill('secret_sauce');
     await loginbutton.click();
 
-
     
     // vrati lokatory vsech tlacitek (uvnitr funkce se vypisuje xpath do konzole)
     const lokatorTlac1 = vratLokatorTlacitka(1, page);
@@ -44,9 +43,6 @@ test('spocti pocet objednavek', async ({ page }) => {
     const lokatorTlac4 = vratLokatorTlacitka(4, page);
     const lokatorTlac5 = vratLokatorTlacitka(5, page);
     const lokatorTlac6 = vratLokatorTlacitka(6, page);
-    
-
-   // await page.locator('article:has-text("Add to cart")').click();
 
     
     //klikne na jednotliva tlacitka
