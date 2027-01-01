@@ -1,5 +1,18 @@
 # Testing-Engeto-Project-3
 
+## Zadání:
+
+Napište tři automatizované testy pomocí frameworku Playwright.Vyberte si libovolnou webovou stránku, kterou chcete otestovat. (např. Engeto.cz).Vytvořte soubor Python (.py), ve kterém napíšete tři automatizované testy pro danou stránku.Pro zjednodušení psaní testů importujte do projektu plugin pytest-playwright.
+
+1. Vyberte si libovolnou webovou stránku, kterou chcete otestovat.
+2. Vytvořte soubor Python (.py), ve kterém napíšete tři automatizované testy pro danou stránku.
+3. Pro zjednodušení psaní testů importujte do projektu plugin pytest-playwright.
+
+P.S. Pokud se někdo cítí jistěji v jiném programovacím jazyce, může ho použít. Jedinou podmínkou je použití frameworku Playwright.
+
+### -> Použil jsem Playwright, ale v jazyce Javascript
+
+
 Stránky se připravují.<br>
 [testy](https://github.com/jonasRower/Testing-Engeto-Project-3/blob/main/testy-doc/md/playwright.md)
 
