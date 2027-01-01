@@ -2,17 +2,18 @@
 
 # Test scénář
 
-
+<br><br>
 ## Název testu: <br>
 Přihlásí se a klikne na všechny tlačítka 'Add to cart' a otestuje, zda se shoduje s počtem objednávek v košíku.
-<br><br>
 
+<br><br>
 ## Spuštění testu: <br>
 Ve složce 'tests', daného projektu, napsat do cmd:
 ```cmd
     npx playwright test odeberObjednavky.spec.js
 ```
 
+<br><br>
 ## Script testu: <br>
 
 ```javascript
@@ -102,7 +103,7 @@ test('spocti pocet objednavek', async ({ page }) => {
 });
 
 ```
-
+<br><br>
 ## Popis testu: <br>
 
 1. <a name="1"></a>Přihlásí se na stránky: https://www.saucedemo.com/
@@ -111,7 +112,7 @@ test('spocti pocet objednavek', async ({ page }) => {
 4. <a name="4"></a>Po přihlášení klikne na všechny tlačítka 'Add to cart'
 5. <a name="5"></a>Testuje, zda ikona košíku obsahuje číslo 6
 
-
+<br><br>
 ## Očekávaný výsledek testu: <br>
 
 Ikona košíku musí obsahovat číslo 6
@@ -119,7 +120,7 @@ Ikona košíku musí obsahovat číslo 6
 ```javascript
     await expect(lokatorKosik).toHaveText('6');
 ```
-
+<br><br>
 ## Popis testu - GUI: <br>
 
 - Bod [1.-3.](#1) - Stránky https://www.saucedemo.com, kde se přihlašuje:<br><br>
@@ -131,7 +132,7 @@ Ikona košíku musí obsahovat číslo 6
 - Bod [5.](#5) - Testuje, zda ikona košíku obsahuje číslo 6:<br><br>
 ![pocObj](https://github.com/jonasRower/Testing-Engeto-Project-3/blob/main/testy-doc/png/pocetObjednavek.png)
 
-
+<br><br>
 ## Lokátory: <br>
 
 Volání funkce, např:
