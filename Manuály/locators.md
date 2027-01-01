@@ -1,6 +1,6 @@
 # Playwright - Javascript
 
-## Lokátory
+## Způsoby jak lokalizovat elementy
 
 ### Testovací stránka
 
