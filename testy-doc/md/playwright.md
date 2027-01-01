@@ -19,4 +19,5 @@ https://www.saucedemo.com
 
 
 
-
+<br><br><br>
+Získej text pomocí .textContent(); a otestuj názvy dle abecedy
