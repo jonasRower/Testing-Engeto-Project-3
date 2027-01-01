@@ -4,13 +4,13 @@
 
 <br><br>
 ## Název testu: <br>
-Přihlásí se, v rozevíracím seznamu vybere položku "Name (A to Z)" a ověří zda jsou položky řazeny vzestupně.
+Přihlásí se, v rozevíracím seznamu vybere položku "Price (Low to high)" a ověří zda jsou položky (ceny) řazeny vzestupně.
 
 <br><br>
 ## Spuštění testu: <br>
 Ve složce 'tests', daného projektu, napsat do cmd:
 ```cmd
-    npx playwright test seznamPolozekAtoZ.spec.spec.js
+    npx playwright test cenaVzestupne.spec.js
 ```
 
 <br><br>
