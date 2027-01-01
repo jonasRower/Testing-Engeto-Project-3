@@ -41,10 +41,10 @@ Přihlásí se a spočte počet tlačítek
 
 ## Popis testu: <br>
 
-1. Přihlásí se na stránky: https://www.saucedemo.com/
-2. Jako "Username" vyplní "standard_user"
-3. Jako "Password" vyplní "secret_sauce"
-4. Po přihlášení spočítá počet tlačítek, které mají popis 'Add to cart'
+1. <a name="1"></a>Přihlásí se na stránky: https://www.saucedemo.com/
+2. <a name="2"></a>Jako "Username" vyplní "standard_user"
+3. <a name="3"></a>Jako "Password" vyplní "secret_sauce"
+4. <a name="4"></a>Po přihlášení spočítá počet tlačítek, které mají popis 'Add to cart'
 
 
 ## Očekávaný výsledek testu: <br>
@@ -54,6 +54,6 @@ Počet tlačítek 'Add to cart' je 6
 
 ## Popis testu - GUI: <br>
 
-Stránky https://www.saucedemo.com, kde se přihlašuje:<br>
+- Bod [1.](#1) - Stránky https://www.saucedemo.com, kde se přihlašuje:<br>
 ![saucedemo](https://github.com/jonasRower/Testing-Engeto-Project-3/blob/main/testy-doc/png/swagLabs.png)
 
