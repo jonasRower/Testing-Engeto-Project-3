@@ -19,8 +19,8 @@ Ve složce 'tests', daného projektu, napsat do cmd:
 
 import { test, expect } from '@playwright/test';
 
-//kliknu na vsechna tlacitka "Add to cart" a overim pocet oobjednavek
-test('spocti pocet objednavek', async ({ page }) => {
+//spocitam pocet tlacitek remove / nebo Add to Cart
+test('spocti pocet tlacitek "Add to cart" a "Remove"', async ({ page }) => {
 
     //nacte stranku
     await page.goto('https://www.saucedemo.com/');
@@ -35,31 +35,43 @@ test('spocti pocet objednavek', async ({ page }) => {
     await loginbutton.click();
 
 
+    //zjisti indexy tlacitek na zaklade random funkce
+    //tzn. bude klikat sice na stejny pocet tlacitek, ale pri kazdem spusteni testu, na tlacitka jina
+    //tim se zabezpeci, ze budou testovana jednotliva tlacitka promenlive
+    const indTlac1 = vratIndexTlacNaZakladeRandomFunkce(0);
+    const indTlac2 = vratIndexTlacNaZakladeRandomFunkce(indTlac1);
+    const indTlac3 = vratIndexTlacNaZakladeRandomFunkce(indTlac2);
+
     
     // vrati lokatory vsech tlacitek (uvnitr funkce se vypisuje xpath do konzole)
-    const lokatorTlac1 = vratLokatorTlacitka(1, page);
-    const lokatorTlac2 = vratLokatorTlacitka(2, page);
-    const lokatorTlac3 = vratLokatorTlacitka(3, page);
-    const lokatorTlac4 = vratLokatorTlacitka(4, page);
-    const lokatorTlac5 = vratLokatorTlacitka(5, page);
-    const lokatorTlac6 = vratLokatorTlacitka(6, page);
+    const lokatorTlac1 = vratLokatorTlacitka(indTlac1, page);
+
+    console.log("\n toto tlacitko(nize), pridava a pak jeste odebira.");
+    const lokatorTlac2 = vratLokatorTlacitka(indTlac2, page);
+    const lokatorTlac3 = vratLokatorTlacitka(indTlac3, page);
 
     
     //klikne na jednotliva tlacitka
     await lokatorTlac1.click();
     await lokatorTlac2.click();
     await lokatorTlac3.click();
-    await lokatorTlac4.click();
-    await lokatorTlac5.click();
-    await lokatorTlac6.click();
-    
+
+    // klikne na tlacitko znovu, cimz ho odebere
+    await lokatorTlac2.click();
 
 
-    const pathKosik = 'html/body/div/div/div/header/div[1]/div[3]/a/span'
-    const xpathKosik = doplnXPath(pathKosik);
-    const lokatorKosik = page.locator(xpathKosik);
+    //zjisti lokator dle nazvu tlacitka
+    const lokatorAddToCart = page.getByRole('button').filter({ hasText:'Add to cart'});
+    const lokatorRemove = page.getByRole('button').filter({ hasText:'Remove'});
 
-    await expect(lokatorKosik).toHaveText('6');
+    const pocetAddToCartExp = 4;
+    const pocetRemove = 2
+
+
+    // testuje pocet tlacitek s jednotlivymi napisy
+    await expect(lokatorAddToCart).toHaveCount(pocetAddToCartExp);
+    await expect(lokatorRemove).toHaveCount(pocetRemove);
+
     
 
     //vati lokator tlacitka (a soucasne vypise xpath do konzole)
@@ -96,6 +108,35 @@ test('spocti pocet objednavek', async ({ page }) => {
         var xpath = doplnXPath(pathCelkem);
 
         return(xpath);
+
+    }
+
+
+    function vratIndexTlacNaZakladeRandomFunkce(indOrig){
+
+        var nahodneBoolean = vratRandomBoolean();
+        if(nahodneBoolean == true){
+            var indNew = indOrig + 2
+        }
+        else{
+             var indNew = indOrig + 1
+        }
+
+        return(indNew);
+
+    }
+
+
+    function vratRandomBoolean(){
+
+        var nahodneCislo = Math.random();
+        var nahodneBoolean = false;
+
+        if(nahodneCislo > 0.5){
+            nahodneBoolean = true;
+        }
+
+        return(nahodneBoolean);
 
     }
 
