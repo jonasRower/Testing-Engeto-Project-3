@@ -13,7 +13,7 @@ https://www.saucedemo.com
 Přihlásí se a spočte počet tlačítek
 <br><br>
 
-## Script testu v jazyce Javascript: <br>
+## Script testu: <br>
 
 ```javascript
 
