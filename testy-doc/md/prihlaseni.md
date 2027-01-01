@@ -5,10 +5,15 @@
 
 ## Název testu: <br>
 Přihlásí se a spočte počet tlačítek
+<br><br><br><br>
+
+## Spuštění testu: <br>
+Ve složce 'tests', daného projektu, napsat do cmd:
+```cmd
+    npx playwright test prihlasASpoctiPocetTlacitek.spec.js
+```
+
 <br><br>
-
-prihlasASpoctiPocetTlacitek.spec.js
-
 ## Script testu: <br>
 
 ```javascript
