@@ -66,8 +66,6 @@ test.only('Nazvy polozek A - Z', async ({ page }) => {
 <br><br>
 ## Očekávaný výsledek testu: <br>
 
-Ikona košíku musí obsahovat číslo 6
-
 pole itemname a sortedNames musí být shodné
 - itemname obsahuje názvy položek načtené na stránce
 - sortedNames obsahuje seřazené názvy, vzestupně
