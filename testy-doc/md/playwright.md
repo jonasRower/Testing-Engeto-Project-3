@@ -22,7 +22,3 @@ https://www.saucedemo.com
 | Ceny položek řazeny, sestupně. | Po přihlášení kliknu na "Price (high to low) a testuji pořadí položek dle ceny - sestupně. | [Price(high to low)](https://github.com/jonasRower/Testing-Engeto-Project-3/blob/main/testy-doc/md/cenaSestupne.md) | [skript](https://github.com/jonasRower/Testing-Engeto-Project-3/blob/main/Playwright_javascript/tests/cenaSestupne.spec.js) |
 
 
-
-
-<br><br><br>
-Získej text pomocí .textContent(); a otestuj názvy dle abecedy
