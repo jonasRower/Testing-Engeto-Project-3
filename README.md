@@ -19,6 +19,10 @@ Instalace a vytvoření prvního testu v Playwright - Javascript
 Způsoby jak lokalizovat elementy
 [lokatory](https://github.com/jonasRower/Testing-Engeto-Project-3/blob/main/Manu%C3%A1ly/locators.md)
 
+Oficiální dokumentace pro Playwright je zde:
+[Playwright](https://playwright.dev/docs/intro)
+
+<br><br>
 ### Testy
 Testovací scénáře
 [scénáře](https://github.com/jonasRower/Testing-Engeto-Project-3/blob/main/testy-doc/md/playwright.md)
