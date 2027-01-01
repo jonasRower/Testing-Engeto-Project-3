@@ -188,7 +188,7 @@ Klikne na jednotlivá tlačítka dané lokátory, např:
 
 Testuje text na lokátoru košíku, který by měl obsahovat text '6'
 ```javascript
-   await expect(lokatorKosik).toHaveText('6');;
+   await expect(lokatorKosik).toHaveText('6');
 ```
 
 Přičemž lokátor košíku je dán její xPath:
