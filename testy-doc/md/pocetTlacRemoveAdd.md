@@ -239,7 +239,7 @@ A pak jedno tlačítko ještě jednou, čímž ho odklikne.
     await lokatorTlac2.click();
 ```
 
-Vyfiltruje si lokátory dle názvu tlačítek a zjistí jejich počty
+Vyfiltruje si lokátory dle názvu tlačítek a otestuje jejich počty
 ```javascript
     //zjisti lokator dle nazvu tlacitka
     const lokatorAddToCart = page.getByRole('button').filter({ hasText:'Add to cart'});
