@@ -4,7 +4,7 @@
 
 <br><br>
 ## Název testu: <br>
-Přihlásí se a klikne na všechny tlačítka 'Add to cart' a otestuje, zda se shoduje s počtem objednávek v košíku.
+Přihlásí se a klikne na všechny tlačítka 'Add to cart' a pak na ně klikne znovu, čímž otestuje, že košík je prázdný. Ikona košíku tedy nemá obsahovat žádné číslo, Jedná se o test negativní.
 
 <br><br>
 ## Spuštění testu: <br>
@@ -44,6 +44,9 @@ test('spocti pocet objednavek', async ({ page }) => {
     const lokatorTlac4 = vratLokatorTlacitka(4, page);
     const lokatorTlac5 = vratLokatorTlacitka(5, page);
     const lokatorTlac6 = vratLokatorTlacitka(6, page);
+    
+
+   // await page.locator('article:has-text("Add to cart")').click();
 
     
     //klikne na jednotliva tlacitka
@@ -53,14 +56,26 @@ test('spocti pocet objednavek', async ({ page }) => {
     await lokatorTlac4.click();
     await lokatorTlac5.click();
     await lokatorTlac6.click();
-    
 
 
+    //odebere objednavky, tim ze na ne klikne znovu
+    await lokatorTlac6.click();
+    await lokatorTlac5.click();
+    await lokatorTlac4.click();
+    await lokatorTlac3.click();
+    await lokatorTlac2.click();
+    await lokatorTlac1.click();
+
+
+    //vrati lokator neexistujicho elementu
     const pathKosik = 'html/body/div/div/div/header/div[1]/div[3]/a/span'
     const xpathKosik = doplnXPath(pathKosik);
     const lokatorKosik = page.locator(xpathKosik);
 
-    await expect(lokatorKosik).toHaveText('6');
+
+
+    // pokud opravdu neexistuje, pak by mel vracet 0
+    await expect(lokatorKosik).toHaveCount(0);
     
 
     //vati lokator tlacitka (a soucasne vypise xpath do konzole)
