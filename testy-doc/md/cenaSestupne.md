@@ -10,7 +10,7 @@ Přihlásí se, v rozevíracím seznamu vybere položku "Price (high to low)" a 
 ## Spuštění testu: <br>
 Ve složce 'tests', daného projektu, napsat do cmd:
 ```cmd
-    npx playwright test cenaVzestupne.spec.js
+    npx playwright test cenaSestupne.spec.js
 ```
 
 <br><br>
