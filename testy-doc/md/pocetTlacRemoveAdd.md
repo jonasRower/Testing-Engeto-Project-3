@@ -149,28 +149,41 @@ test('spocti pocet tlacitek "Add to cart" a "Remove"', async ({ page }) => {
 1. <a name="1"></a>Přihlásí se na stránky: https://www.saucedemo.com/
 2. <a name="2"></a>Jako "Username" vyplní "standard_user"
 3. <a name="3"></a>Jako "Password" vyplní "secret_sauce"
-4. <a name="4"></a>Po přihlášení klikne na všechny tlačítka 'Add to cart'
-5. <a name="5"></a>Testuje, zda ikona košíku obsahuje číslo 6
+4. <a name="4"></a>Po přihlášení klikne na 3 tlačítka 'Add to cart'
+5. <a name="5"></a>Pak klikne ještě na jedno tlačítko znovu, čímž ho odklikne.
+6. <a name="6"></a>Očekávám že bude počet tlačítek s nápisem 'Add to cart' rovno 4 a s nápisem 'Remove', ty budou 2.
 
 <br><br>
 ## Očekávaný výsledek testu: <br>
 
-Ikona košíku musí obsahovat číslo 6
+Filtruje tlačítka s názvy 'Add to cart' a 'Remove', pomocí:
 
 ```javascript
-    await expect(lokatorKosik).toHaveText('6');
+    const lokatorAddToCart = page.getByRole('button').filter({ hasText:'Add to cart'});
+    const lokatorRemove = page.getByRole('button').filter({ hasText:'Remove'});
 ```
+
+Počty tlačítek by měly být:
+```javascript
+    // testuje pocet tlacitek s jednotlivymi napisy
+    await expect(lokatorAddToCart).toHaveCount(4);
+    await expect(lokatorRemove).toHaveCount(2);
+```
+
 <br><br>
 ## Popis testu - GUI: <br>
 
 - Bod [1.-3.](#1) - Stránky https://www.saucedemo.com, kde se přihlašuje:<br><br>
 ![saucedemo](https://github.com/jonasRower/Testing-Engeto-Project-3/blob/main/testy-doc/png/swagLabs.png)
 
-- Bod [4.](#4) - Klikne na všechna tlačítka 'Add to cart':<br><br>
+- Bod [4.](#4) - Klikne na 3 tlačítka 'Add to cart':<br><br>
 ![butt](https://github.com/jonasRower/Testing-Engeto-Project-3/blob/main/testy-doc/png/AddToCart.png)
 
-- Bod [5.](#5) - Testuje, zda ikona košíku obsahuje číslo 6:<br><br>
-![pocObj](https://github.com/jonasRower/Testing-Engeto-Project-3/blob/main/testy-doc/png/pocetObjednavek.png)
+- Bod [5.](#5) - Odklikne jedno tlačítko:<br><br>
+![pocObj](https://github.com/jonasRower/Testing-Engeto-Project-3/blob/main/testy-doc/png/odklik.png)
+
+- Bod 6 - Testuji počet tlačítek:<br>'Add to cart' - 4x<br>'Remove' - 2x<br><br>
+![42](https://github.com/jonasRower/Testing-Engeto-Project-3/blob/main/testy-doc/png/4_2.png)
 
 <br><br>
 ## Lokátory: <br>
