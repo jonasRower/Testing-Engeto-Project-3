@@ -65,14 +65,12 @@ test.only('Nazvy polozek Z - A', async ({ page }) => {
 <br><br>
 ## Očekávaný výsledek testu: <br>
 
-Ikona košíku musí obsahovat číslo 6
-
-pole itemname a sortedNames musí být shodné
+pole itemname a reversedNames musí být shodné
 - itemname obsahuje názvy položek načtené na stránce
-- sortedNames obsahuje seřazené názvy, vzestupně
+- reversedNames obsahuje seřazené názvy, sestupně
 
 ```javascript
-    await expect(itemname).toEqual(sortedNames);
+    await expect(itemname).toEqual(reversedNames);
 ```
 <br><br>
 ## Popis testu - GUI: <br>
@@ -80,11 +78,11 @@ pole itemname a sortedNames musí být shodné
 - Bod [1.-3.](#1) - Stránky https://www.saucedemo.com, kde se přihlašuje:<br><br>
 ![saucedemo](https://github.com/jonasRower/Testing-Engeto-Project-3/blob/main/testy-doc/png/swagLabs.png)
 
-- Bod [4.](#4) - Klikne na položku, v rozevíracím seznamu "Name (A to Z)":<br><br>
-![AZ](https://github.com/jonasRower/Testing-Engeto-Project-3/blob/main/testy-doc/png/AZ.png)
+- Bod [4.](#4) - Klikne na položku, v rozevíracím seznamu "Name (Z to A)":<br><br>
+![AZ](https://github.com/jonasRower/Testing-Engeto-Project-3/blob/main/testy-doc/png/ZA.png)
 
 - Bod [5.](#5) - Testuje, zda názvy položek jsou skutečně řazeny v abecedním pořadí, vzestupně:<br><br>
-![AZPol](https://github.com/jonasRower/Testing-Engeto-Project-3/blob/main/testy-doc/png/azpol.png)
+![AZPol](https://github.com/jonasRower/Testing-Engeto-Project-3/blob/main/testy-doc/png/zapol.png)
 
 <br><br>
 ## Lokátory: <br>
