@@ -4,7 +4,7 @@
 
 <br><br>
 ## Název testu: <br>
-Přihlásí se, v rozevíracím seznamu vybere položku "Price (Low to high)" a ověří zda jsou položky (ceny) řazeny vzestupně.
+Přihlásí se, v rozevíracím seznamu vybere položku "Price (low to high)" a ověří zda jsou položky (ceny) řazeny vzestupně.
 
 <br><br>
 ## Spuštění testu: <br>
@@ -109,8 +109,8 @@ test.only('Vzestupne podle ceny', async ({ page }) => {
 1. <a name="1"></a>Přihlásí se na stránky: https://www.saucedemo.com/
 2. <a name="2"></a>Jako "Username" vyplní "standard_user"
 3. <a name="3"></a>Jako "Password" vyplní "secret_sauce"
-4. <a name="4"></a>Po přihlášení vybere z rozevíracího seznamu položku "Name (A to Z)".
-5. <a name="5"></a>Testuje, zda názvy položek jsou řazeny, v abecedním pořadí, vzestupném.
+4. <a name="4"></a>Po přihlášení vybere z rozevíracího seznamu položku "Price (low to high)".
+5. <a name="5"></a>Testuje, zda ceny položek jsou řazeny, v pořadí, vzestupném.
 
 <br><br>
 ## Očekávaný výsledek testu: <br>
