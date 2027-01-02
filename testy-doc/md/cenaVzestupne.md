@@ -4,7 +4,12 @@
 
 <br><br>
 ## Název testu: <br>
+Ceny položek řazeny, vzestupně.
+
+<br><br>
+## Popis testu: <br>
 Přihlásí se, v rozevíracím seznamu vybere položku "Price (low to high)" a ověří zda jsou položky (ceny) řazeny vzestupně.
+
 
 <br><br>
 ## Spuštění testu: <br>
