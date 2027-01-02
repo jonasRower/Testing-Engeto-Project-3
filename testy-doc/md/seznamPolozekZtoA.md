@@ -3,6 +3,10 @@
 
 <br><br>
 ## Název testu: <br>
+Položky řazeny dle názvu, sestupně.
+
+<br><br>
+## Popis testu: <br>
 Přihlásí se, v rozevíracím seznamu vybere položku "Name (Z to A)" a ověří zda jsou položky řazeny sestupně.
 
 <br><br>
