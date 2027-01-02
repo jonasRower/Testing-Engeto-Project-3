@@ -1,6 +1,6 @@
 import { test, expect } from '@playwright/test';
 
-//kliknu na vsechna tlacitka "Add to cart" a overim pocet oobjednavek
+//kliknu na vsechna tlacitka "Add to cart" a pak na ně kliknu znovu, čímž je odeberu. V košíku by tedy neměla byt žádná objednavka.
 test('spocti pocet objednavek', async ({ page }) => {
 
     //nacte stranku
