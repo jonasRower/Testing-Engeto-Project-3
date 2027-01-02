@@ -20,7 +20,7 @@ Ve složce 'tests', daného projektu, napsat do cmd:
 
 import { test, expect } from '@playwright/test';
 
-    test('prihlas se a spocti pocet tlacitek', async ({ page }) => {
+test('prihlas se a spocti pocet tlacitek', async ({ page }) => {
 
     await page.goto('https://www.saucedemo.com/');
     const username = page.locator('#user-name');
