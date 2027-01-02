@@ -1,7 +1,7 @@
 import { test, expect } from '@playwright/test';
 
 //kliknu na vsechna tlacitka "Add to cart" a overim pocet oobjednavek
-test('neexistujici objednavka', async ({ page }) => {
+test('spocti pocet objednavek', async ({ page }) => {
 
     //nacte stranku
     await page.goto('https://www.saucedemo.com/');
