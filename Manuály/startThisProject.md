@@ -44,6 +44,11 @@ V tom případě je potřeba updatnout projekt. Před samotným příkazem je po
   npm init playwright@latest
 ```
 
+Při instalaci samozřejmě nastavíme Javascript
+```cmd
+  Do you want to use TypeScript or JavaScript? · JavaScript
+```
+
 Pak by již první test měl by být spustitelný
 ```cmd
   npx playwright test prihlasASpoctiPocetTlacitek.spec.js
