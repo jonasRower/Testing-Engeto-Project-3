@@ -4,6 +4,9 @@
 
 <br><br>
 ## Název testu: <br>
+Neexistující počet objednávek.
+
+## Popis testu <br>
 Přihlásí se a klikne na všechny tlačítka 'Add to cart' a pak na ně klikne znovu, čímž otestuje, že košík je prázdný. Ikona košíku tedy nemá obsahovat žádné číslo, Jedná se o test negativní.
 
 <br><br>
