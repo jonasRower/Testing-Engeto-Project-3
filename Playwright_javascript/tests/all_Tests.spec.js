@@ -103,7 +103,7 @@ test.only('spocti pocet objednavek', async ({ page }) => {
 });
 
 
-//kliknu na vsechna tlacitka "Add to cart" a overim pocet oobjednavek
+//kliknu na vsechna tlacitka "Add to cart" a pak na ně kliknu znovu, čímž je odeberu. V košíku by tedy neměla být žádná objednavka.
 test.only('neexistujici objednavka', async ({ page }) => {
 
     //nacte stranku
