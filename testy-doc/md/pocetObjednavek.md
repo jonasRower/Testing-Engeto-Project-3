@@ -3,6 +3,10 @@
 
 <br><br>
 ## Název testu: <br>
+Spočti počet objednávek.
+
+<br><br>
+## Popis testu: <br>
 Přihlásí se a klikne na všechny tlačítka 'Add to cart' a otestuje, zda se shoduje s počtem objednávek v košíku.
 
 <br><br>
