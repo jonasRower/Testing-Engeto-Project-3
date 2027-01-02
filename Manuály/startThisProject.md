@@ -1,5 +1,5 @@
 
-## Spuštění tohoto projektu
+## Spuštění tohoto projektu - manuálně
 
 Do vytvořené složky v PC klonujeme projekt pomocí cmd
 
