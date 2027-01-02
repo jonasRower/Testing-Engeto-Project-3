@@ -6,6 +6,10 @@
 Testuje počet tlačítek 'Add to cart' a 'Remove'.
 
 <br><br>
+## Popis testu: <br>
+Přihlášení na stránku, přidání 3 objednávek a odebrání 1. Testuji počet tlačítek 'Add to cart' a 'Remove'.
+
+<br><br>
 ## Spuštění testu: <br>
 Ve složce 'tests', daného projektu, napsat do cmd:
 ```cmd
