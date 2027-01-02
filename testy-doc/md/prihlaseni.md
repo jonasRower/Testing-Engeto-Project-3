@@ -4,9 +4,13 @@
 
 
 ## Název testu: <br>
-Přihlásí se a spočte počet tlačítek
-<br><br><br>
+Přihlášení + počet tlač.
 
+<br><br><br>
+## Popis testu: <br>
+Přihlášení na stránku a testování správného počtu tlačítek 'Add to cart'.
+
+<br><br><br>
 ## Spuštění testu: <br>
 Ve složce 'tests', daného projektu, napsat do cmd:
 ```cmd
