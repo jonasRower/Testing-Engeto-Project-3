@@ -26,7 +26,7 @@ Může nastat situace, kdy cmd vrací:
   throw err;
   ^
   
-  Error: Cannot find module 'C:\Users\jonas\node_modules\playwright\cli.js'
+  Error: Cannot find module 'C:\Users\user\node_modules\playwright\cli.js'
       at Module._resolveFilename (node:internal/modules/cjs/loader:1048:15)
       at Module._load (node:internal/modules/cjs/loader:901:27)
       at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:83:12)
