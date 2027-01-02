@@ -44,7 +44,7 @@ V tom případě je potřeba updatnout projekt. Před samotným příkazem je po
   npm init playwright@latest
 ```
 
-Při instalaci samozřejmě nastavíme Javascript
+Při instalaci samozřejmě nastavíme Javascript:
 ```cmd
   Do you want to use TypeScript or JavaScript? · JavaScript
 ```
