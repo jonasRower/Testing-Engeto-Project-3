@@ -25,7 +25,7 @@ Ve složce 'tests', daného projektu, napsat do cmd:
 import { test, expect } from '@playwright/test';
 
 //kliknu na vsechna tlacitka "Add to cart" a pak na ně kliknu znovu, čímž je odeberu. V košíku by tedy neměla byt žádná objednavka.
-test('spocti pocet objednavek', async ({ page }) => {
+test('neexistujici objednavka', async ({ page }) => {
 
     //nacte stranku
     await page.goto('https://www.saucedemo.com/');
