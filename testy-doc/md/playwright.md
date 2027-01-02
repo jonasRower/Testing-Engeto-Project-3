@@ -24,7 +24,7 @@ https://www.saucedemo.com
 <br><br>
 V [souboru zde](https://github.com/jonasRower/Testing-Engeto-Project-3/blob/main/Playwright_javascript/tests/all_Tests.spec.js) jsou zkopirovány všechny testy, tak aby se dali testy spustit jedním příkazem.
 ```cmd
-    npx playwright test prihlasASpoctiPocetTlacitek.spec.js
+    npx playwright test all_Tests.spec.js
 ```
 
 
