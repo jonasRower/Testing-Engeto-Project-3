@@ -18,7 +18,7 @@ Ve složce 'tests', daného projektu, napsat do cmd:
 
 ```javascript
 
-    import { test, expect } from '@playwright/test';
+import { test, expect } from '@playwright/test';
 
     test('prihlas se a spocti pocet tlacitek', async ({ page }) => {
 
