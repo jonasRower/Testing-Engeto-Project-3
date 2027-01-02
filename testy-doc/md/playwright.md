@@ -22,7 +22,7 @@ https://www.saucedemo.com
 | Ceny položek řazeny, sestupně. | Po přihlášení kliknu na "Price (high to low) a testuji pořadí položek dle ceny - sestupně. | [Price(high to low)](https://github.com/jonasRower/Testing-Engeto-Project-3/blob/main/testy-doc/md/cenaSestupne.md) | [skript](https://github.com/jonasRower/Testing-Engeto-Project-3/blob/main/Playwright_javascript/tests/cenaSestupne.spec.js) |
 
 <br><br>
-V [souboru zde](https://github.com/jonasRower/Testing-Engeto-Project-3/blob/main/Playwright_javascript/tests/all_Tests.spec.js) jsou zkopirovány všechny testy, tak aby se dali testy spustit jedním příkazem.
+V [souboru zde](https://github.com/jonasRower/Testing-Engeto-Project-3/blob/main/Playwright_javascript/tests/all_Tests.spec.js) jsou zkopirovány všechny testy, tak aby se daly spustit jedním příkazem.
 ```cmd
     npx playwright test all_Tests.spec.js
 ```
