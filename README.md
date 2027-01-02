@@ -23,7 +23,7 @@ Testovací skripty
 <br><br>
 ### Stažení projektu
 Můžeš postupovat dle [postupu](https://github.com/jonasRower/Testing-Engeto-Project-3/blob/main/Manu%C3%A1ly/startThisProject.md), manuálně.<br>
-Nebo stačí jen stáhnout soubor .bat a ten spustit, 
+Nebo stačí jen stáhnout soubor .bat a ten spustit, [info zde](https://github.com/jonasRower/Testing-Engeto-Project-3/blob/main/Manu%C3%A1ly/startThisProjectBat.md).
 
 
 <br><br>
